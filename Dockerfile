@@ -1,3 +1,5 @@
 FROM nginx:alpine
 COPY workboard.html /usr/share/nginx/html/index.html
-EXPOSE 80
+COPY default.conf.template /etc/nginx/templates/default.conf.template
+ENV PORT=10000
+EXPOSE 10000
